@@ -1,2 +1,24 @@
-# shahadatsiam
-Hello world This is my profile
+# Hi 👋 I'm MD SHAHADAT HOSSAIN SIAM 
+
+🎓 CSE Student at Daffodil International University  
+💻 Learning C, C++, Java & Python  
+🚀 Passionate about coding & problem solving  
+
+## 🔧 Skills
+- C
+- C++
+- Java
+- Python
+- Git & GitHub
+
+## 📊 GitHub Stats
+![Siam's GitHub stats](https://github.com/shahadatsiam22/shahadatsiam22)
+
+## 🌱 Currently Learning
+- Data Structures
+- Algorithms
+- Competitive Programming
+
+## 📫 Connect with me
+- Facebook:
+- LinkedIn:
